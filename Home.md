@@ -1,3 +1,8 @@
+## Before we begin
+Note that this is a general explanation of Forms and how Cumulus works.<br>
+Please head to the wiki of the platform implementing Cumulus for platform specific information.<br>
+* [Floodgate Forms information](https://github.com/GeyserMC/Floodgate/wiki/Forms)
+
 ## Introduction to Forms
 
 Bedrock has a cool exclusive feature called Forms.<br>
