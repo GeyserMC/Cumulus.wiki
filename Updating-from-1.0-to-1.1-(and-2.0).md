@@ -86,7 +86,7 @@ CustomForm.builder()
     .label("geyser.auth.login.form.details.desc")
     .input("geyser.auth.login.form.details.email", "account@geysermc.org", "")
     .input("geyser.auth.login.form.details.pass", "123456", "")
-    .responseHandler((form, responseData) -> {
+    .responseHandler(responseData -> {
         CustomFormResponse response = form.parseResponse(responseData);
         if (!response.isCorrect()) {
             buildAndShowLoginDetailsWindow(session);
@@ -98,7 +98,7 @@ CustomForm.builder()
 ```
 2.0 introduces various new methods to make it easier to handle responses.
 
-It introduces `validResultHandler(BiConsumer<Form, ValidFormResponseResult> | Consumer<ValidFormResponseResult>))`,
+It introduces `validResultHandler(BiConsumer<Form, ValidFormResponseResult> | Consumer<ValidFormResponseResult>)`,
 `invalidResultHandler` and `closedResultHandler`.
 
 And it also introduces `resultHandler(BiConsumer<Form, FormResponseResult> | Consumer<FormResult>, ResultType...)`, which allows you to handle multiple responses in one handler.
@@ -110,8 +110,5 @@ CustomForm.builder()
     .label("geyser.auth.login.form.details.desc")
     .input("geyser.auth.login.form.details.email", "account@geysermc.org", "")
     .input("geyser.auth.login.form.details.pass", "123456", "")
-    .resultHandler(
-            result -> buildAndShowLoginDetailsWindow(session),
-            ResultType.CLOSED, ResultType.INVALID
-    )
+    .closedOrInvalidResultHandler(() -> buildAndShowLoginDetailsWindow(session))
     .validResultHandler(response -> session.authenticate(response.next(), response.next())));
