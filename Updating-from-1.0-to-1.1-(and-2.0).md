@@ -46,7 +46,7 @@ This was how an optional component would work:
 <br>
 <br>
 <br>
-This lead to awkward response handling where you basically had to check if it was added manually, as you can see in the code example above.
+This led to awkward response handling where you basically had to check if it was added manually, as you can see in the code example above.
 
 The new logic guarantees that the optional component will claim an id, but it still depends on the `shouldAdd` to be shown to the client or not.<br>
 Meaning that the code example above can be simplified to this:
@@ -99,9 +99,9 @@ CustomForm.builder()
 2.0 introduces various new methods to make it easier to handle responses.
 
 It introduces `validResultHandler(BiConsumer<Form, ValidFormResponseResult> | Consumer<ValidFormResponseResult>)`,
-`invalidResultHandler` and `closedResultHandler`.
+`invalidResultHandler` and `closedResultHandler` (and `closedOrInvalidResultHandler`).
 
-And it also introduces `resultHandler(BiConsumer<Form, FormResponseResult> | Consumer<FormResult>, ResultType...)`, which allows you to handle multiple responses in one handler.
+It also introduces `resultHandler(BiConsumer<Form, FormResponseResult> | Consumer<FormResult>, ResultType...)`, which allows you to handle multiple responses in one handler.
 
 In 2.0, the given code example could be changed to something like this:
 ```java
