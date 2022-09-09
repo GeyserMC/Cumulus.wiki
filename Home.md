@@ -1,3 +1,8 @@
+# Outdated information warning
+This wiki hasn't been updated to Cumulus 1.1 and later.<br>
+For accurate information please visit the [Floodgate Forms information](https://wiki.geysermc.org/floodgate/forms/).<br>
+<br><br>
+
 ## Before we begin
 Note that this is a general explanation of Forms and how Cumulus works.<br>
 Please head to the wiki of the platform implementing Cumulus for platform specific information.<br>
