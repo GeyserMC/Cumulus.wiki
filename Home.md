@@ -1,6 +1,6 @@
 # Outdated information warning
 This wiki hasn't been updated to Cumulus 1.1 and later.<br>
-For accurate information please visit the [Floodgate Forms information](https://wiki.geysermc.org/floodgate/forms/).<br>
+For accurate information please visit the [Cumulus information on the Geyser wiki](https://wiki.geysermc.org/geyser/forms/).<br>
 <br><br>
 
 ## Before we begin
